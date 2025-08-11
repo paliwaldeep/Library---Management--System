@@ -22,11 +22,6 @@ Project Structure:
 └── LibraryManagementSystem.java
 
 
-How To Run:
--Clone the repository
--git clone https://github.com/gouravpatidar326/Library-Management-System.git
--cd library-management-system
-
 Compile the source code:
 javac *.java
 
